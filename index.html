@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Game Room</title>
+<style>
+:root{--felt:#14402f;--felt-deep:#0d2c20;--cream:#f7f0de;--ink:#15120f;--gold:#e3b64d;--mut:#b9c9bd;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root{--felt:#102f23;--felt-deep:#0a2018}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(120% 80% at 50% 0,var(--felt),var(--felt-deep));color:var(--cream);font-family:"Helvetica Neue",Arial,sans-serif;padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom))}
+main{max-width:520px;margin:0 auto}
+h1{font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:40px;margin:28px 0 6px}
+p.sub{color:var(--mut);margin:0 0 28px}
+a.tile{display:block;text-decoration:none;color:var(--ink);background:var(--cream);border-radius:14px;padding:20px 18px;margin-bottom:14px;box-shadow:0 2px 0 rgba(0,0,0,.35),0 10px 22px rgba(0,0,0,.35)}
+a.tile:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+a.tile b{display:block;font-size:20px;margin-bottom:6px}
+a.tile span{font-size:14px;color:#5d5547}
+.tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;background:var(--gold);color:var(--ink);border-radius:99px;padding:4px 10px}
+footer{margin-top:30px;font-size:13px;color:var(--mut)}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<main>
+<h1>The Game Room</h1>
+<p class="sub">Party games for teams, retros and away days.</p>
+<a class="tile" href="fill-the-blanks.html">
+<b>Agile Office – Fill the Blanks</b>
+<span>A fill-in-the-blank card game for work teams. Play your funniest card, then vote.</span><br>
+<span class="tag">Playable demo</span>
+</a>
+<footer>More games coming soon. <a href="https://agilewithsmillington.co.uk">Back to Agile with Smillington</a></footer>
+</main>
+</body>
+</html>
